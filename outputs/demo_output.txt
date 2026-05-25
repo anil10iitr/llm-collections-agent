@@ -1,0 +1,55 @@
+﻿
+============================================================
+  LLM Collections Agent ΓÇö DEMO MODE
+  (Set OPENAI_API_KEY for live LLM responses)
+============================================================
+
+  Borrower:  Alex Johnson
+  Amount:    $1,500.00
+  DPD:       45 days
+  Strategy:  FIRM (Medium DPD ΓÇö clear & structured)
+
+------------------------------------------------------------
+
+[94m  [AGENT][0m
+  Hello, may I speak with Alex Johnson?
+
+[92m  [BORROWER][0m
+  Yes, this is Alex Johnson. Who is this?
+
+[94m  [AGENT][0m
+  This is a communication from ABC Collections. This is an attempt to collect a debt, and any information obtained will be used for that purpose. I'm calling regarding your account with an outstanding balance of $1,500.00. To verify your identity, could you please confirm your date of birth?
+
+[92m  [BORROWER][0m
+  My birthday is March 15, 1985.
+
+[94m  [AGENT][0m
+  Thank you for confirming, Alex. I can see your account is 45 days past due with a balance of $1,500.00. I'd like to help you resolve this today. Would you be able to make a payment arrangement?
+
+[92m  [BORROWER][0m
+  I've been having some financial difficulties. I can't pay it all at once.
+
+[94m  [AGENT][0m
+  I completely understand, and I appreciate your honesty. We do have flexible options ΓÇö for example, we could arrange an initial payment of $450.00 today and set up a payment plan for the remainder over 3 months. Would that work for you?
+
+[92m  [BORROWER][0m
+  That sounds more manageable. I think I could do that.
+
+[94m  [AGENT][0m
+  Wonderful, Alex! I'm noting a Promise to Pay of $450.00 for today's date. You'll receive an SMS confirmation shortly. Is there anything else I can help you with?
+
+[92m  [BORROWER][0m
+  No, that's all. Thank you.
+
+[94m  [AGENT][0m
+  Thank you for your time and cooperation. Have a good day.
+
+------------------------------------------------------------
+  CALL OUTCOME
+  Status:     PTP RECEIVED [OK]
+  PTP Amount: $450.00
+  PTP Date:   2026-05-25
+  Turns:      6
+  Compliant:  [OK] Mini Miranda delivered
+============================================================
+
